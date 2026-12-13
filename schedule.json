@@ -1,0 +1,636 @@
+{
+  "units": [
+    {
+      "id": "fund",
+      "name": "Fundamentals of Cyber Security",
+      "short": "FoCS",
+      "codes": "VU23213, VU23214, VU23217",
+      "labPrefix": "C1",
+      "labsFolder": "https://tafensw-my.sharepoint.com/:f:/r/personal/pravesh_dahal2_tafensw_edu_au/Documents/2.%20Cert%20IV%20Cyber-%20Everything/2.%20Labs/1.%20Fundamentals%20of%20Cyber%20Security_Cloudlabs?d=wc6963d309e744415ad62d9a50c2dec5e&csf=1&web=1&e=MKbGI7",
+      "assessmentFolder": "https://tafensw-my.sharepoint.com/:f:/r/personal/pravesh_dahal2_tafensw_edu_au/Documents/2.%20Cert%20IV%20Cyber-%20Everything/3.%20Assessments/Fundamentals%20of%20Cyber%20Security?d=w4303807d53544d8c8f716e90f0c4e582&csf=1&web=1&e=zLLih0"
+    },
+    {
+      "id": "pentest",
+      "name": "Network and Web Pentesting",
+      "short": "NWPT",
+      "codes": "VU23215, VU23222",
+      "labPrefix": "C2",
+      "labsFolder": "https://tafensw-my.sharepoint.com/:f:/r/personal/pravesh_dahal2_tafensw_edu_au/Documents/2.%20Cert%20IV%20Cyber-%20Everything/2.%20Labs/2.%20Network%20and%20Web%20Pentesting_Cloudlabs?d=w91251d1f37f34eb9872cbbccdfcbba2d&csf=1&web=1&e=1CRPhF",
+      "assessmentFolder": "https://tafensw-my.sharepoint.com/:f:/r/personal/pravesh_dahal2_tafensw_edu_au/Documents/2.%20Cert%20IV%20Cyber-%20Everything/3.%20Assessments/Network%20and%20Web%20Pentesting?d=wa26ca836bb634266b9d1b74088f6c4b0&csf=1&web=1&e=Q1eRlD"
+    },
+    {
+      "id": "nsda",
+      "name": "Network Security and Data Analysis",
+      "short": "NSDA",
+      "codes": "VU23216, VU23218",
+      "labPrefix": "C3",
+      "labsFolder": "https://tafensw-my.sharepoint.com/:f:/r/personal/pravesh_dahal2_tafensw_edu_au/Documents/2.%20Cert%20IV%20Cyber-%20Everything/2.%20Labs/3.%20Network%20Security%20and%20DataAnalysis_Cloudlabs?d=w00c800eaaa184b1e98069c0f657c522f&csf=1&web=1&e=87bNxr",
+      "assessmentFolder": "https://tafensw-my.sharepoint.com/:f:/r/personal/pravesh_dahal2_tafensw_edu_au/Documents/2.%20Cert%20IV%20Cyber-%20Everything/3.%20Assessments/Net%20Sec%20and%20Data%20Analysis?d=w0153cf8d439745bf90b0ed2168c24746&csf=1&web=1&e=6i0Gde"
+    },
+    {
+      "id": "automate",
+      "name": "Automate Pentesting",
+      "codes": "ICTPRG434, VU23226",
+      "labPrefix": "C4",
+      "labsFolder": "https://tafensw-my.sharepoint.com/:f:/r/personal/pravesh_dahal2_tafensw_edu_au/Documents/2.%20Cert%20IV%20Cyber-%20Everything/2.%20Labs/4.%20Automate%20Pentesting_Cloudlabs?d=w482587f2f08946a4b57bdd5bac0f7b90&csf=1&web=1&e=gBcxqX",
+      "assessmentFolder": ""
+    },
+    {
+      "id": "project",
+      "name": "Cyber Project",
+      "codes": "BSBINS401, VU23219, VU23220, VU23221",
+      "labsFolder": "https://tafensw-my.sharepoint.com/:f:/r/personal/pravesh_dahal2_tafensw_edu_au/Documents/2.%20Cert%20IV%20Cyber-%20Everything/2.%20Labs/5.%20Cyber%20Project_Cloudlabs?d=wed4ddaa069e14e32906aaec843300535&csf=1&web=1&e=rS5yu9",
+      "assessmentFolder": ""
+    },
+    {
+      "id": "wit",
+      "name": "Self paced units",
+      "short": "WIT",
+      "codes": "ICTICT443, BSBWHS309, VU23223",
+      "labsFolder": "",
+      "assessmentFolder": ""
+    },
+    {
+      "id": "general",
+      "name": "General",
+      "codes": ""
+    }
+  ],
+  "tryhackme": {
+    "How to use TryHackMe": "https://tryhackme.com/room/howtousetryhackme",
+    "OpenVPN": "https://tryhackme.com/room/openvpn",
+    "Starting Out In Cyber Sec": "https://tryhackme.com/room/startingoutincybersec",
+    "Learning Cyber Security": "https://tryhackme.com/room/beginnerpathintro",
+    "Security Awareness": "https://tryhackme.com/room/securityawarenessintro",
+    "Common Attacks": "https://tryhackme.com/room/commonattacks",
+    "Offensive Security Intro": "https://tryhackme.com/room/offensivesecurityintro",
+    "Introductory Networking": "https://tryhackme.com/room/introtonetworking",
+    "What is Networking?": "https://tryhackme.com/room/whatisnetworking",
+    "Operating Systems: Introduction": "https://tryhackme.com/room/operatingsystemsintroduction",
+    "Traffic Analysis Essentials": "https://tryhackme.com/room/trafficanalysisessentials",
+    "CyberChef: The Basics": "https://tryhackme.com/room/cyberchefbasics",
+    "Linux Fundamentals Part 1": "https://tryhackme.com/room/linuxfundamentalspart1",
+    "Vulnerabilities 101": "https://tryhackme.com/room/vulnerabilities101",
+    "Vulnerabilites 101": "https://tryhackme.com/room/vulnerabilities101",
+    "Security Engineer Intro": "https://tryhackme.com/room/securityengineerintro",
+    "Pentesting Fundamentals": "https://tryhackme.com/room/pentestingfundamentals",
+    "The Hacker Methodology": "https://tryhackme.com/room/hackermethodology",
+    "Nmap": "https://tryhackme.com/room/furthernmap",
+    "RustScan": "https://tryhackme.com/room/rustscan",
+    "Metasploit: Introduction": "https://tryhackme.com/room/metasploitintro",
+    "Ice": "https://tryhackme.com/room/ice",
+    "Hydra": "https://tryhackme.com/room/hydra",
+    "Blue": "https://tryhackme.com/room/blue",
+    "Geolocating Images": "https://tryhackme.com/room/geolocatingimages",
+    "Wifi Hacking 101": "https://tryhackme.com/room/wifihacking101",
+    "Wi-Fi Fundamentals and Reconnaissance": "https://tryhackme.com/room/wififundamentalsandrecon",
+    "HTTP in detail": "https://tryhackme.com/room/httpindetail",
+    "Web Application Security": "https://tryhackme.com/room/introwebapplicationsecurity",
+    "Introduction to SIEM": "https://tryhackme.com/room/introtosiem",
+    "Introduction to OWASP ZAP": "https://tryhackme.com/room/learnowaspzap",
+    "Intro to Logs": "https://tryhackme.com/room/introtologs",
+    "Cryptography Basics": "https://tryhackme.com/room/cryptographybasics",
+    "Junior Security Analyst Intro": "https://tryhackme.com/room/jrsecanalystintrouxo",
+    "Splunk: Exploriing SPL": "https://tryhackme.com/room/splunkexploringspl",
+    "Splunk: Exploring SPL": "https://tryhackme.com/room/splunkexploringspl",
+    "Burp Suite: Repeater": "https://tryhackme.com/room/burpsuiterepeater",
+    "SQLMAP": "https://tryhackme.com/room/sqlmap",
+    "NoSQL Injection Basics": "https://tryhackme.com/room/nosqlinjectiontutorial",
+    "Corridor": "https://tryhackme.com/room/corridor",
+    "Neighbour": "https://tryhackme.com/room/neighbour",
+    "OWASP Broken Access Control": "https://tryhackme.com/room/owaspbrokenaccesscontrol",
+    "SOC L1 Alert Reporting": "https://tryhackme.com/room/socl1alertreporting",
+    "Intro to Cyber Threat Intel": "https://tryhackme.com/room/cyberthreatintel",
+    "Python Basics": "https://tryhackme.com/room/pythonbasics",
+    "Preparation": "https://tryhackme.com/room/preparation",
+    "IR Playbooks": "https://tryhackme.com/room/irplaybooks",
+    "Nessus": "https://tryhackme.com/room/rpnessusredux",
+    "sudo security bypass": "https://tryhackme.com/room/sudovulnsbypass",
+    "Bolt": "https://tryhackme.com/room/bolt",
+    "OpenVAS": "https://tryhackme.com/room/openvas",
+    "Easy Peasy": "https://tryhackme.com/room/easypeasyctf",
+    "Brooklyn Nine Nine": "https://tryhackme.com/room/brooklynninenine",
+    "Caido: The Basics": "https://tryhackme.com/room/caidobasics"
+  },
+  "linkNames": {
+    "https://tryhackme.com/": "TryHackMe website",
+    "https://skillsforall.com/": "Cisco Skills for All",
+    "https://linuxjourney.com/": "Linux Journey",
+    "https://ubuntu.com/tutorials/command-line-for-beginners#1-overview": "Ubuntu tutorial: The Linux command line for beginners",
+    "https://learningcontent.cisco.com/games/binary/index.html": "Cisco Binary Game",
+    "https://www.subnetting.net/Subnetting.aspx?mode=practice": "Subnetting.net: Subnetting practice",
+    "https://www.quackit.com/database/tutorial/what_is_a_database.cfm": "Quackit: What is a Database?",
+    "https://sqlbolt.com/": "SQLBolt: Interactive SQL lessons",
+    "https://www.isdecisions.com/user-security-awareness-game/": "IS Decisions: User Security Awareness Game",
+    "http://www.pentest-standard.org/index.php/Main_Page": "Penetration Testing Execution Standard (PTES)",
+    "https://www.computersecuritystudent.com/HOME/index.html": "Computer Security Student | Cyber Security Lessons, Tutorials, and Training",
+    "https://www.phishingbox.com/phishing-iq-test/quiz.php?reset=1": "PhishingBox: Phishing IQ Test",
+    "https://www.keepersecurity.com/blog/2023/08/04/understanding-rockyou-txt-a-tool-for-security-and-a-weapon-for-hackers/": "Keeper Security: Understanding RockYou.txt",
+    "https://howdns.works/": "How DNS Works (illustrated guide)",
+    "https://howhttps.works/why-do-we-need-https/": "How HTTPS Works: Why do we need HTTPS?",
+    "https://www.microsoft.com/en-au/security/business/security-101/what-is-siem": "Microsoft Security 101: What is SIEM?",
+    "https://portswigger.net/web-security/sql-injection/lab-retrieve-hidden-data": "PortSwigger lab: SQL injection, retrieve hidden data",
+    "https://portswigger.net/web-security/sql-injection/lab-login-bypass": "PortSwigger lab: SQL injection, login bypass",
+    "https://www.linkedin.com/learning/incident-handling-process-cybersecurity-labs-powered-by-hack-the-box?u=57684225": "LinkedIn Learning: Incident Handling Process (Cybersecurity Labs powered by Hack The Box)"
+  },
+  "clusters": [
+    {
+      "name": "Fundamentals of Cyber Security",
+      "short": "FoCS",
+      "unit": "fund",
+      "units": [
+        {
+          "code": "VU23213",
+          "title": "Utilise basic network concepts and protocols required in cyber security"
+        },
+        {
+          "code": "VU23214",
+          "title": "Configure and secure networked end points"
+        },
+        {
+          "code": "VU23217",
+          "title": "Recognise the need for cyber security in an organisation"
+        }
+      ]
+    },
+    {
+      "name": "Network and Web Penetration Testing",
+      "short": "NWPT",
+      "unit": "pentest",
+      "units": [
+        {
+          "code": "VU23215",
+          "title": "Test concepts and procedures for cyber security"
+        },
+        {
+          "code": "VU23222",
+          "title": "Expose website security vulnerabilities"
+        }
+      ]
+    },
+    {
+      "name": "Network Security and Data Analysis",
+      "short": "NSDA",
+      "unit": "nsda",
+      "units": [
+        {
+          "code": "VU23216",
+          "title": "Perform basic cyber security data analysis"
+        },
+        {
+          "code": "VU23218",
+          "title": "Implement network security infrastructure for an organisation"
+        }
+      ]
+    },
+    {
+      "name": "Cyber Project",
+      "unit": "project",
+      "units": [
+        {
+          "code": "BSBINS401",
+          "title": "Analyse and present research information"
+        },
+        {
+          "code": "VU23219",
+          "title": "Manage the security infrastructure for the organisation"
+        },
+        {
+          "code": "VU23220",
+          "title": "Develop and carry out a cyber security industry project"
+        },
+        {
+          "code": "VU23221",
+          "title": "Evaluate and test an incident response plan for an enterprise"
+        }
+      ]
+    },
+    {
+      "name": "Automate Penetration Testing",
+      "unit": "automate",
+      "units": [
+        {
+          "code": "ICTPRG434",
+          "title": "Automate Processes"
+        },
+        {
+          "code": "VU23226",
+          "title": "Test concepts and procedures for cyber exploitation"
+        }
+      ]
+    },
+    {
+      "name": "Working in IT and Policy",
+      "short": "WIT",
+      "unit": "wit",
+      "selfPaced": true,
+      "units": [
+        {
+          "code": "ICTICT443",
+          "title": "Work collaboratively in the ICT industry"
+        },
+        {
+          "code": "VU23223",
+          "title": "Apply cyber security legislation, privacy and ethical practices"
+        },
+        {
+          "code": "BSBWHS309",
+          "title": "Contribute effectively to WHS communication and consultation processes"
+        }
+      ]
+    }
+  ],
+  "version": "1.1 (draft)",
+  "updated": "2026-12-12",
+  "course": {
+    "title": "22603VIC - Cert IV in Cyber Security (Part time)",
+    "intake": "Part-time · Semester 2, 2027 · Planning draft",
+    "location": "Meadowbank",
+    "start": "2027-07-19",
+    "end": "2027-12-04",
+    "classDays": [
+      "Wed",
+      "Sat"
+    ],
+    "platform": {
+      "name": "TDC learning platform",
+      "url": "https://www.studytafensw.edu.au/"
+    },
+    "submit": {
+      "name": "studytafensw.edu.au",
+      "url": "https://www.studytafensw.edu.au/"
+    },
+    "mode": "Part-time",
+    "classTimes": "Wed 6:00 PM – 9:00 PM · Sat 10:00 AM – 1:00 PM and 1:30 PM – 4:30 PM"
+  },
+  "holidays": [],
+  "breaks": [
+    {
+      "name": "Term break",
+      "start": "2027-09-27",
+      "end": "2027-10-10"
+    }
+  ],
+  "assessments": [
+    {
+      "title": "Automate Pentesting",
+      "unit": "automate",
+      "due": "2027-09-05",
+      "note": "Sunday 5 September, 11:59 PM"
+    },
+    {
+      "title": "BSBWHS309 Contribute effectively to WHS communication and consultation processes",
+      "unit": "wit",
+      "due": "2027-09-26",
+      "note": "Sunday 26 September, 11:59 PM"
+    },
+    {
+      "title": "Cyber Project",
+      "unit": "project",
+      "due": "2027-11-28",
+      "note": "Sunday 28 November, 11:59 PM"
+    }
+  ],
+  "sessions": [
+    {
+      "date": "2027-07-21",
+      "unit": "automate",
+      "topics": "Topic 1- Introduction to pentesting techniques and automation tools\n\nExplanation of Unit Automate Pentesting\n\nVulnerability Management\nVulnerabilty Scanning\nCVSS\nAPT & TTP\nATT&CK Framework (Navigator)\nCyber Kill Chain\nZero Trust Networking",
+      "activities": "C4T01L1 - ClientMWDefense",
+      "homework": "Vulnerabilites 101 (TryHackMe)\nIntro to Cyber Threat Intel (TryHackMe)\nPython Basics (TryHackMe)\nPython Tutorial (W3schools)",
+      "tag": "Wed 6:00 PM – 9:00 PM",
+      "hours": 3
+    },
+    {
+      "date": "2027-07-24",
+      "unit": "project",
+      "topics": "Topic 1: Information and security policies",
+      "activities": "Part 1: Undertake research and develop a project plan\n\nTask 1: Undertake research and write a draft research report",
+      "homework": "SOC L1 Alert Reporting (TryHackMe)",
+      "tag": "Sat 10:00 AM – 1:00 PM and 1:30 PM – 4:30 PM",
+      "hours": 6
+    },
+    {
+      "date": "2027-07-28",
+      "unit": "automate",
+      "topics": "Topic 2: Advanced pentesting tools (Part 1)\n\nSearchsploit\nMetasploit\nFile transfer (Wget & Python server)",
+      "activities": "C4T02L1 - VulnExploits",
+      "homework": "",
+      "tag": "Wed 6:00 PM – 9:00 PM",
+      "hours": 3
+    },
+    {
+      "date": "2027-07-31",
+      "unit": "project",
+      "topics": "",
+      "activities": "",
+      "homework": "",
+      "title": "Topic 1: Information and security policies (continued)",
+      "tag": "Sat 10:00 AM – 1:00 PM and 1:30 PM – 4:30 PM",
+      "hours": 6
+    },
+    {
+      "date": "2027-08-04",
+      "unit": "automate",
+      "topics": "Topic 2: Advanced pentesting tools (Part 2)\n\nNessus",
+      "activities": "C4T02L2 - NessusInfoGather\n\nCyber Challenge_8 (Optional)",
+      "homework": "Nessus (TryHackMe)\nPython Tutorial (W3schools)",
+      "tag": "Wed 6:00 PM – 9:00 PM",
+      "hours": 3
+    },
+    {
+      "date": "2027-08-07",
+      "unit": "project",
+      "topics": "Topic 2: Establish project team\nTopic 3: Develop an  Incident Response Plan (IRP)",
+      "activities": "Part 1: Undertake research and develop a project plan\n\nTask 2: Seek feedback on draft research report  (Cl_CyberSecProject_Pro2of2_Appx_Email1_Research_Report_Submission)\n\nTask 3: Develop a Project Plan",
+      "homework": "Preparation (TryHackMe)\nIR Playbooks (TryHackMe)\n\nhttp://www.pentest-standard.org/index.php/Main_Page",
+      "tag": "Sat 10:00 AM – 1:00 PM and 1:30 PM – 4:30 PM",
+      "hours": 6
+    },
+    {
+      "date": "2027-08-11",
+      "unit": "automate",
+      "topics": "Topic 3: Introduction to automation (Part 1)",
+      "activities": "C4T03L1 - AlgoFlowCharts\nC4T03L2 - LoopsConds\nC4T03L3 - SimpleScript",
+      "homework": "Part 1 Task 1 – Collaborate with Others to Establish Problem Guidelines\nPart 1 Task 2 – Design abstract script, flowchart, and algorithm",
+      "tag": "Wed 6:00 PM – 9:00 PM",
+      "hours": 3
+    },
+    {
+      "date": "2027-08-14",
+      "unit": "project",
+      "topics": "",
+      "activities": "",
+      "homework": "",
+      "title": "Topic 3: Develop an  Incident Response Plan (IRP) (continued)",
+      "tag": "Sat 10:00 AM – 1:00 PM and 1:30 PM – 4:30 PM",
+      "hours": 6
+    },
+    {
+      "date": "2027-08-18",
+      "unit": "automate",
+      "topics": "Topic 3: Introduction to automation (Part 2)",
+      "activities": "C4T03L1 - AlgoFlowCharts\nC4T03L2 - LoopsConds\nC4T03L3 - SimpleScript",
+      "homework": "Part 1 Task 3 – Run the Script and Check the Outcome and Documentation\nPart 1 Task 4 – Share script output and seek feedback",
+      "tag": "Wed 6:00 PM – 9:00 PM",
+      "hours": 3
+    },
+    {
+      "date": "2027-08-21",
+      "unit": "project",
+      "topics": "Topic 4: Determining risk categories",
+      "activities": "Part 1: Undertake research and develop a project plan\n\nTask 3: Develop a Project Plan\n\nPart 2: Distribute project paln to stakeholders",
+      "homework": "",
+      "tag": "Sat 10:00 AM – 1:00 PM and 1:30 PM – 4:30 PM",
+      "hours": 6
+    },
+    {
+      "date": "2027-08-25",
+      "unit": "automate",
+      "topics": "Topic 4: Basic manual enumeration & Privilege escalation\n\nTypes of Exploit\nLinPeas\nLinEnum\nSUID\nSudoers file exploit\nStabiilising Shell\n\nTopic 5: Documenting and reporting",
+      "activities": "C4T04L1 - ExploitShells\nC4T04L3 - LinuxPrivEsc\n\nsudo security bypass (TryHackMe)\nBolt (TryHackMe)\n\nCyber Challenge_1 (Optional)",
+      "homework": "Part 2 Task 1 – Manual exploitation and privilege exploitation\nPart 2 Task 2 – Apply common technologies to defend workstations",
+      "tag": "Wed 6:00 PM – 9:00 PM",
+      "hours": 3
+    },
+    {
+      "date": "2027-08-28",
+      "unit": "project",
+      "topics": "Topic 5: Gather research information",
+      "activities": "Part 1: Undertake research and develop a project plan\n\nTask 3: Develop a Project Plan\n\nPart 2: Distribute project paln to stakeholders",
+      "homework": "Complete\nCI_CyberSecProject_AE_Pro2of2_Appx_ProjectPlan\n\nCI_CyberSecProject_Pro2of2_Appx_Email2_Project_Plan_Submission",
+      "tag": "Sat 10:00 AM – 1:00 PM and 1:30 PM – 4:30 PM",
+      "hours": 6
+    },
+    {
+      "date": "2027-09-01",
+      "unit": "automate",
+      "topics": "",
+      "activities": "",
+      "homework": "",
+      "title": "Blackbox Challenges",
+      "tag": "Wed 6:00 PM – 9:00 PM",
+      "hours": 3
+    },
+    {
+      "date": "2027-09-04",
+      "unit": "project",
+      "topics": "Topic 6: Present research information",
+      "activities": "Part 3: Execute the IRP/T Project\n\nTask 1: Undertake detailed research into Gelos cyber security systems\nTask 2: Develop an Incident Response Plan (IRP)  - Red Team Playbook",
+      "homework": "Documents required:\n\nPart B of the Cl_CyberSecProject_AE_Pro2of2_Appx_ReportTemplate\n\nCI_CyberSecProject_AE_Pro2of2_Appx_RedTeamPlaybook",
+      "tag": "Sat 10:00 AM – 1:00 PM and 1:30 PM – 4:30 PM",
+      "hours": 6
+    },
+    {
+      "date": "2027-09-08",
+      "unit": "automate",
+      "topics": "",
+      "activities": "",
+      "homework": "",
+      "title": "Resubmission support / General questions",
+      "tag": "Wed 6:00 PM – 9:00 PM",
+      "hours": 3
+    },
+    {
+      "date": "2027-09-11",
+      "unit": "project",
+      "topics": "Topic 7: Security system controls and infrastructure",
+      "activities": "C3T07L1 - Performing Security baseline scan using OpenVAS.docx",
+      "homework": "Complete\n\nCl_CyberSecProject_AE_Pro2of2_Appx_ReportTemplate\n\nOpenVAS (TryHackMe)",
+      "tag": "Sat 10:00 AM – 1:00 PM and 1:30 PM – 4:30 PM",
+      "hours": 6
+    },
+    {
+      "date": "2027-09-15",
+      "unit": "project",
+      "topics": "",
+      "activities": "Part 3: Execute the IRP/T Project\n\nTask 2: Develop an Incident Response Plan (IRP) - Red Team Playbook",
+      "homework": "",
+      "title": "Topic 8: Develop an IRT exercise",
+      "tag": "Wed 6:00 PM – 9:00 PM",
+      "hours": 3
+    },
+    {
+      "date": "2027-09-18",
+      "unit": "project",
+      "topics": "Topic 8: Develop an IRT exercise",
+      "activities": "Part 3: Execute the IRP/T Project\n\nTask 2: Develop an Incident Response Plan (IRP) - Red Team Playbook",
+      "homework": "CI_CyberSecProject_AE_Pro2of2_Appx_RedTeamPlaybook",
+      "tag": "Sat 10:00 AM – 1:00 PM and 1:30 PM – 4:30 PM",
+      "hours": 6
+    },
+    {
+      "date": "2027-09-22",
+      "unit": "project",
+      "topics": "",
+      "activities": "Part 3: Execute the IRP/T Project\n\nTask 2: Develop an Incident Response Plan (IRP) - Red Team Playbook",
+      "homework": "",
+      "title": "Topic 8: Develop an IRT exercise",
+      "tag": "Wed 6:00 PM – 9:00 PM",
+      "hours": 3
+    },
+    {
+      "date": "2027-09-25",
+      "unit": "project",
+      "topics": "Topic 8: Develop an IRT exercise",
+      "activities": "Part 3: Execute the IRP/T Project\n\nTask 2: Develop an Incident Response Plan (IRP) - Red Team Playbook",
+      "homework": "CI_CyberSecProject_AE_Pro2of2_Appx_RedTeamPlaybook",
+      "tag": "Sat 10:00 AM – 1:00 PM and 1:30 PM – 4:30 PM",
+      "hours": 6
+    },
+    {
+      "date": "2027-10-13",
+      "unit": "project",
+      "topics": "",
+      "activities": "Task 2: Develop an Incident Response Plan (IRP) - Blue team Playbook",
+      "homework": "",
+      "title": "Topic 9: Prepare for the IRT exercise",
+      "tag": "Wed 6:00 PM – 9:00 PM",
+      "hours": 3
+    },
+    {
+      "date": "2027-10-16",
+      "unit": "project",
+      "topics": "Topic 9: Prepare for the IRT exercise",
+      "activities": "Task 2: Develop an Incident Response Plan (IRP) - Blue team Playbook",
+      "homework": "CI_CyberSecProject_AE_Pro2of2_Appx_IncidentResponsePlanTemplate",
+      "tag": "Sat 10:00 AM – 1:00 PM and 1:30 PM – 4:30 PM",
+      "hours": 6
+    },
+    {
+      "date": "2027-10-20",
+      "unit": "project",
+      "topics": "",
+      "activities": "Task 2: Develop an Incident Response Plan (IRP) - Blue team Playbook",
+      "homework": "",
+      "title": "Topic 9: Prepare for the IRT exercise",
+      "tag": "Wed 6:00 PM – 9:00 PM",
+      "hours": 3
+    },
+    {
+      "date": "2027-10-23",
+      "unit": "project",
+      "topics": "Topic 9: Prepare for the IRT exercise",
+      "activities": "Task 2: Develop an Incident Response Plan (IRP) - Blue team Playbook",
+      "homework": "CI_CyberSecProject_AE_Pro2of2_Appx_IncidentResponsePlanTemplate",
+      "tag": "Sat 10:00 AM – 1:00 PM and 1:30 PM – 4:30 PM",
+      "hours": 6
+    },
+    {
+      "date": "2027-10-27",
+      "unit": "project",
+      "topics": "",
+      "activities": "",
+      "homework": "",
+      "title": "Practise for IRT Exercise",
+      "tag": "Wed 6:00 PM – 9:00 PM",
+      "hours": 3
+    },
+    {
+      "date": "2027-10-30",
+      "unit": "project",
+      "topics": "Practise for IRT Exercise",
+      "activities": "",
+      "homework": "",
+      "tag": "Sat 10:00 AM – 1:00 PM and 1:30 PM – 4:30 PM",
+      "hours": 6
+    },
+    {
+      "date": "2027-11-03",
+      "unit": "project",
+      "topics": "Practise for IRT Exercise",
+      "activities": "",
+      "homework": "",
+      "tag": "Wed 6:00 PM – 9:00 PM",
+      "hours": 3
+    },
+    {
+      "date": "2027-11-06",
+      "unit": "project",
+      "topics": "Topic 10 - Carry out IRTx Day (Book your calender)",
+      "activities": "",
+      "homework": "",
+      "tag": "Sat 10:00 AM – 1:00 PM and 1:30 PM – 4:30 PM",
+      "hours": 6
+    },
+    {
+      "date": "2027-11-10",
+      "unit": "project",
+      "topics": "",
+      "activities": "",
+      "homework": "",
+      "title": "Topic 11: Evaluate the IRT exercise",
+      "tag": "Wed 6:00 PM – 9:00 PM",
+      "hours": 3
+    },
+    {
+      "date": "2027-11-13",
+      "unit": "project",
+      "topics": "Topic 11: Evaluate the IRT exercise",
+      "activities": "Part 4: Evaluate the Incident Response Plan exercise\n\nTask 1: Evaluate the Incident Response Plan exercise\n\nPart 5: Develop and present Cyber-Security Implementation Plan\n\nTask 1: Develop an implementation plan\nTask 2: Present research findings, recommendations and lessons learnt",
+      "homework": "Documents to complete\n\nCI_CyberSecProject_AE_Pro2of2_Appx_EndProjectReport\n\nCI_CyberSecProject_AE_Pro2of2_Appx_CyberSecurityImplemenationPlan\n\nGant Chart\n\nCl_CyberSecProject_AE_Pro2of2_Email3_End_of_Project_Submission\n\nPart 5: Task 2: Reflection powerpoint",
+      "tag": "Sat 10:00 AM – 1:00 PM and 1:30 PM – 4:30 PM",
+      "hours": 6
+    },
+    {
+      "date": "2027-11-17",
+      "unit": "project",
+      "topics": "",
+      "activities": "",
+      "homework": "",
+      "title": "Topic 11: Evaluate the IRT exercise",
+      "tag": "Wed 6:00 PM – 9:00 PM",
+      "hours": 3
+    },
+    {
+      "date": "2027-11-20",
+      "unit": "project",
+      "topics": "Topic 11: Evaluate the IRT exercise",
+      "activities": "Part 4: Evaluate the Incident Response Plan exercise\n\nTask 1: Evaluate the Incident Response Plan exercise\n\nPart 5: Develop and present Cyber-Security Implementation Plan\n\nTask 1: Develop an implementation plan\nTask 2: Present research findings, recommendations and lessons learnt",
+      "homework": "Documents to complete\n\nCI_CyberSecProject_AE_Pro2of2_Appx_EndProjectReport\n\nCI_CyberSecProject_AE_Pro2of2_Appx_CyberSecurityImplemenationPlan\n\nGant Chart\n\nCl_CyberSecProject_AE_Pro2of2_Email3_End_of_Project_Submission\n\nPart 5: Task 2: Reflection powerpoint",
+      "tag": "Sat 10:00 AM – 1:00 PM and 1:30 PM – 4:30 PM",
+      "hours": 6
+    },
+    {
+      "date": "2027-11-24",
+      "unit": "project",
+      "topics": "",
+      "activities": "Team presentation of the project",
+      "homework": "",
+      "title": "Project handoff (Presentation)",
+      "tag": "Wed 6:00 PM – 9:00 PM",
+      "hours": 3
+    },
+    {
+      "date": "2027-11-27",
+      "unit": "project",
+      "topics": "",
+      "activities": "Team presentation of the project",
+      "homework": "Submit your assessemnt\n(List of documents to submit is under Additional Resources Directory)",
+      "title": "Project handoff (Presentation)",
+      "tag": "Sat 10:00 AM – 1:00 PM and 1:30 PM – 4:30 PM",
+      "hours": 6
+    },
+    {
+      "date": "2027-12-01",
+      "unit": "project",
+      "topics": "",
+      "activities": "",
+      "homework": "",
+      "title": "Resubmission support / General questions",
+      "tag": "Wed 6:00 PM – 9:00 PM",
+      "hours": 3
+    },
+    {
+      "date": "2027-12-04",
+      "unit": "project",
+      "topics": "",
+      "activities": "",
+      "homework": "",
+      "title": "Resubmission support / General questions",
+      "tag": "Sat 10:00 AM – 1:00 PM and 1:30 PM – 4:30 PM",
+      "hours": 6
+    }
+  ],
+  "unscheduled": []
+}
