@@ -240,8 +240,8 @@
       ]
     }
   ],
-  "version": "1.1 (draft)",
-  "updated": "2026-12-12",
+  "version": "1.2 (draft)",
+  "updated": "2026-12-13",
   "course": {
     "title": "22603VIC - Cert IV in Cyber Security (Part time)",
     "intake": "Part-time · Semester 2, 2027 · Planning draft",
@@ -378,9 +378,9 @@
     {
       "date": "2027-08-21",
       "unit": "project",
-      "topics": "Topic 4: Determining risk categories",
+      "topics": "Topic 4: Determining risk categories\nTopic 5: Gather research information",
       "activities": "Part 1: Undertake research and develop a project plan\n\nTask 3: Develop a Project Plan\n\nPart 2: Distribute project paln to stakeholders",
-      "homework": "",
+      "homework": "Complete\nCI_CyberSecProject_AE_Pro2of2_Appx_ProjectPlan\n\nCI_CyberSecProject_Pro2of2_Appx_Email2_Project_Plan_Submission",
       "tag": "Sat 10:00 AM – 1:00 PM and 1:30 PM – 4:30 PM",
       "hours": 6
     },
@@ -396,9 +396,10 @@
     {
       "date": "2027-08-28",
       "unit": "project",
-      "topics": "Topic 5: Gather research information",
-      "activities": "Part 1: Undertake research and develop a project plan\n\nTask 3: Develop a Project Plan\n\nPart 2: Distribute project paln to stakeholders",
-      "homework": "Complete\nCI_CyberSecProject_AE_Pro2of2_Appx_ProjectPlan\n\nCI_CyberSecProject_Pro2of2_Appx_Email2_Project_Plan_Submission",
+      "topics": "",
+      "activities": "",
+      "homework": "",
+      "title": "Additional content: Explaining NetLab Environment",
       "tag": "Sat 10:00 AM – 1:00 PM and 1:30 PM – 4:30 PM",
       "hours": 6
     },
@@ -417,7 +418,7 @@
       "unit": "project",
       "topics": "Topic 6: Present research information",
       "activities": "Part 3: Execute the IRP/T Project\n\nTask 1: Undertake detailed research into Gelos cyber security systems\nTask 2: Develop an Incident Response Plan (IRP)  - Red Team Playbook",
-      "homework": "Documents required:\n\nPart B of the Cl_CyberSecProject_AE_Pro2of2_Appx_ReportTemplate\n\nCI_CyberSecProject_AE_Pro2of2_Appx_RedTeamPlaybook",
+      "homework": "Documents required:\n\nPart B of the Cl_CyberSecProject_AE_Pro2of2_Appx_ReportTemplate",
       "tag": "Sat 10:00 AM – 1:00 PM and 1:30 PM – 4:30 PM",
       "hours": 6
     },
@@ -445,7 +446,7 @@
       "unit": "project",
       "topics": "",
       "activities": "Part 3: Execute the IRP/T Project\n\nTask 2: Develop an Incident Response Plan (IRP) - Red Team Playbook",
-      "homework": "",
+      "homework": "CI_CyberSecProject_AE_Pro2of2_Appx_RedTeamPlaybook",
       "title": "Topic 8: Develop an IRT exercise",
       "tag": "Wed 6:00 PM – 9:00 PM",
       "hours": 3
@@ -464,7 +465,7 @@
       "unit": "project",
       "topics": "",
       "activities": "Part 3: Execute the IRP/T Project\n\nTask 2: Develop an Incident Response Plan (IRP) - Red Team Playbook",
-      "homework": "",
+      "homework": "CI_CyberSecProject_AE_Pro2of2_Appx_RedTeamPlaybook",
       "title": "Topic 8: Develop an IRT exercise",
       "tag": "Wed 6:00 PM – 9:00 PM",
       "hours": 3
@@ -483,7 +484,7 @@
       "unit": "project",
       "topics": "",
       "activities": "Task 2: Develop an Incident Response Plan (IRP) - Blue team Playbook",
-      "homework": "",
+      "homework": "CI_CyberSecProject_AE_Pro2of2_Appx_IncidentResponsePlanTemplate",
       "title": "Topic 9: Prepare for the IRT exercise",
       "tag": "Wed 6:00 PM – 9:00 PM",
       "hours": 3
@@ -502,7 +503,7 @@
       "unit": "project",
       "topics": "",
       "activities": "Task 2: Develop an Incident Response Plan (IRP) - Blue team Playbook",
-      "homework": "",
+      "homework": "CI_CyberSecProject_AE_Pro2of2_Appx_IncidentResponsePlanTemplate",
       "title": "Topic 9: Prepare for the IRT exercise",
       "tag": "Wed 6:00 PM – 9:00 PM",
       "hours": 3
