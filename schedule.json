@@ -240,7 +240,7 @@
       ]
     }
   ],
-  "version": "1.5 (draft)",
+  "version": "1.7 (draft)",
   "updated": "2026-12-13",
   "course": {
     "title": "22603VIC - Cert IV in Cyber Security (Part time Cont)",
@@ -278,19 +278,22 @@
       "title": "Automate Pentesting",
       "unit": "automate",
       "due": "2027-09-05",
-      "note": "Sunday 5 September, 11:59 PM"
+      "note": "Sunday 5 September, 11:59 PM",
+      "submitUrl": "https://www.studytafensw.edu.au/unit?id=21187#unitassessment"
     },
     {
       "title": "BSBWHS309 Contribute effectively to WHS communication and consultation processes",
       "unit": "wit",
       "due": "2027-09-26",
-      "note": "Sunday 26 September, 11:59 PM"
+      "note": "Sunday 26 September, 11:59 PM",
+      "submitUrl": "https://www.studytafensw.edu.au/unit?id=23685#unitassessment"
     },
     {
       "title": "Cyber Project",
       "unit": "project",
       "due": "2027-11-28",
-      "note": "Sunday 28 November, 11:59 PM"
+      "note": "Sunday 28 November, 11:59 PM",
+      "submitUrl": "https://www.studytafensw.edu.au/unit?id=21183#unitassessment"
     }
   ],
   "sessions": [
